@@ -34,3 +34,13 @@ Siapa pun yang menjalankan proyek ini harus menambahkan konfigurasi Firebase sen
 ## Status
 
 Proyek pribadi yang masih aktif dikembangkan.
+
+## Kamera yang diuji
+
+- TP-Link Tapo C200 (uji koneksi CCTV lewat RTSP dan ONVIF, port 554 dan 2020)
+
+## Batasan yang diketahui
+
+- Audio dua arah (bicara dari HP ke speaker kamera) tidak tersedia untuk kamera Tapo lewat RTSP/ONVIF, karena kamera hanya mendukung ONVIF Profile S. Fitur bicara tetap memakai aplikasi Tapo.
+- Akses dari luar jaringan rumah belum tersedia di NIGHTWATCH. Untuk saat ini RTSP dipakai di Wi-Fi yang sama. Akses jarak jauh yang direncanakan memakai VPN, bukan port forwarding.
+- Kontrol PTZ lewat ONVIF belum terverifikasi di semua model dan firmware Tapo.
