@@ -1,0 +1,8 @@
+build/
+bin/
+gen/
+*.keystore
+*.jks
+google-services.json
+local.properties
+.gradle/
